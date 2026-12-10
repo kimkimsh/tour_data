@@ -1855,8 +1855,68 @@
     },
     "media": [
       {
+        "alt": "가을이 반가워지는 부여 여행_충남_부여_백제문화단지_4.jpg",
+        "url": "https://tong.visitkorea.or.kr/cms/resource/89/4165789_image2_1.jpg",
+        "kind": "photo",
+        "caption": null,
+        "attribution": "출처: 한국관광공사 TourAPI",
+        "licenseCode": "Type1",
+        "noTransform": false,
+        "sourceField": "detailImage2.originimgurl"
+      },
+      {
+        "alt": "가을이 반가워지는 부여 여행_충남_부여_백제문화단지_5.jpg",
+        "url": "https://tong.visitkorea.or.kr/cms/resource/90/4165790_image2_1.jpg",
+        "kind": "photo",
+        "caption": null,
+        "attribution": "출처: 한국관광공사 TourAPI",
+        "licenseCode": "Type1",
+        "noTransform": false,
+        "sourceField": "detailImage2.originimgurl"
+      },
+      {
+        "alt": "가을이 반가워지는 부여 여행_충남_부여_백제문화단지_6.jpg",
+        "url": "https://tong.visitkorea.or.kr/cms/resource/91/4165791_image2_1.jpg",
+        "kind": "photo",
+        "caption": null,
+        "attribution": "출처: 한국관광공사 TourAPI",
+        "licenseCode": "Type1",
+        "noTransform": false,
+        "sourceField": "detailImage2.originimgurl"
+      },
+      {
+        "alt": "가을이 반가워지는 부여 여행_충남_부여_백제문화단지_7.jpg",
+        "url": "https://tong.visitkorea.or.kr/cms/resource/92/4165792_image2_1.jpg",
+        "kind": "photo",
+        "caption": null,
+        "attribution": "출처: 한국관광공사 TourAPI",
+        "licenseCode": "Type1",
+        "noTransform": false,
+        "sourceField": "detailImage2.originimgurl"
+      },
+      {
+        "alt": "가을이 반가워지는 부여 여행_충남_부여_백제문화단지_3.jpg",
+        "url": "https://tong.visitkorea.or.kr/cms/resource/88/4165788_image2_1.jpg",
+        "kind": "photo",
+        "caption": null,
+        "attribution": "출처: 한국관광공사 TourAPI",
+        "licenseCode": "Type1",
+        "noTransform": false,
+        "sourceField": "detailImage2.originimgurl"
+      },
+      {
         "alt": "백제문화단지",
         "url": "https://tong.visitkorea.or.kr/cms/resource/20/3578220_image2_1.jpg",
+        "kind": "photo",
+        "caption": null,
+        "attribution": "출처: 한국관광공사 TourAPI",
+        "licenseCode": "Type1",
+        "noTransform": false,
+        "sourceField": "detailImage2.originimgurl"
+      },
+      {
+        "alt": "백제문화단지",
+        "url": "https://tong.visitkorea.or.kr/cms/resource/13/3578213_image2_1.jpg",
         "kind": "photo",
         "caption": null,
         "attribution": "출처: 한국관광공사 TourAPI",
@@ -1887,26 +1947,6 @@
       {
         "alt": "백제문화단지",
         "url": "https://tong.visitkorea.or.kr/cms/resource/14/3578214_image2_1.jpg",
-        "kind": "photo",
-        "caption": null,
-        "attribution": "출처: 한국관광공사 TourAPI",
-        "licenseCode": "Type1",
-        "noTransform": false,
-        "sourceField": "detailImage2.originimgurl"
-      },
-      {
-        "alt": "백제문화단지",
-        "url": "https://tong.visitkorea.or.kr/cms/resource/24/3578224_image2_1.jpg",
-        "kind": "photo",
-        "caption": null,
-        "attribution": "출처: 한국관광공사 TourAPI",
-        "licenseCode": "Type1",
-        "noTransform": false,
-        "sourceField": "detailImage2.originimgurl"
-      },
-      {
-        "alt": "백제문화단지",
-        "url": "https://tong.visitkorea.or.kr/cms/resource/23/3578223_image2_1.jpg",
         "kind": "photo",
         "caption": null,
         "attribution": "출처: 한국관광공사 TourAPI",
@@ -2064,7 +2104,7 @@
     "ktoContentId": "1103949",
     "contentTypeId": 12,
     "heritageLabel": null,
-    "ktoModifiedAt": "2026-11-11",
+    "ktoModifiedAt": "2026-12-09",
     "lDongSignguCd": "760",
     "certifications": [],
     "unescoComponentNote": "사비 왕궁과 능사를 고증해 새로 지은 곳입니다. 유적 자체가 아니라 재현 시설입니다."

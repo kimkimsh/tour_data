@@ -1,74 +1,74 @@
 {
   "crowd": [
     {
-      "rate": 32.82,
-      "baseYmd": "20261222",
+      "rate": 35.3,
+      "baseYmd": "20261223",
       "poiSlug": "gongsanseong",
       "isPredicted": true
     },
     {
-      "rate": 37.35,
-      "baseYmd": "20261222",
+      "rate": 40.5,
+      "baseYmd": "20261223",
       "poiSlug": "muryeong-royal-tombs",
       "isPredicted": true
     },
     {
-      "rate": 43.99,
-      "baseYmd": "20261222",
+      "rate": 41.6,
+      "baseYmd": "20261223",
       "poiSlug": "gongju-national-museum",
       "isPredicted": true
     },
     {
-      "rate": 26.84,
-      "baseYmd": "20261222",
+      "rate": 28.69,
+      "baseYmd": "20261223",
       "poiSlug": "gomanaru",
       "isPredicted": true
     },
     {
-      "rate": 22.06,
-      "baseYmd": "20261222",
+      "rate": 25.31,
+      "baseYmd": "20261223",
       "poiSlug": "busosanseong",
       "isPredicted": true
     },
     {
-      "rate": 32.28,
-      "baseYmd": "20261222",
+      "rate": 31.69,
+      "baseYmd": "20261223",
       "poiSlug": "jeongnimsaji",
       "isPredicted": true
     },
     {
-      "rate": 24.98,
-      "baseYmd": "20261222",
+      "rate": 25.43,
+      "baseYmd": "20261223",
       "poiSlug": "buyeo-national-museum",
       "isPredicted": true
     },
     {
-      "rate": 20.83,
-      "baseYmd": "20261222",
+      "rate": 21,
+      "baseYmd": "20261223",
       "poiSlug": "buyeo-royal-tombs",
       "isPredicted": true
     },
     {
-      "rate": 23.21,
-      "baseYmd": "20261222",
+      "rate": 21.8,
+      "baseYmd": "20261223",
       "poiSlug": "buyeo-naseong",
       "isPredicted": true
     },
     {
-      "rate": 24.93,
-      "baseYmd": "20261222",
+      "rate": 23.97,
+      "baseYmd": "20261223",
       "poiSlug": "baekje-cultural-land",
       "isPredicted": true
     },
     {
       "rate": 33.19,
-      "baseYmd": "20261222",
+      "baseYmd": "20261223",
       "poiSlug": "gungnamji",
       "isPredicted": true
     },
     {
-      "rate": 17.29,
-      "baseYmd": "20261222",
+      "rate": 16.78,
+      "baseYmd": "20261223",
       "poiSlug": "gudeurae-sculpture-park",
       "isPredicted": true
     }
@@ -78,7 +78,7 @@
       "scope": "district",
       "state": "none",
       "warning": null,
-      "checkedAt": "2026-12-23",
+      "checkedAt": "2026-12-24",
       "signguCd5": "44150",
       "unknownReason": null
     },
@@ -86,7 +86,7 @@
       "scope": "district",
       "state": "none",
       "warning": null,
-      "checkedAt": "2026-12-23",
+      "checkedAt": "2026-12-24",
       "signguCd5": "44760",
       "unknownReason": null
     }
@@ -95,32 +95,32 @@
     {
       "today": {
         "state": "good",
-        "detail": "흐림 · 최고 8℃ · 최저 -1℃ · 강수확률 30%. 야외 이동에 무리가 없는 예보입니다",
+        "detail": "흐림 · 최고 8℃ · 최저 0℃ · 강수확률 30%. 야외 이동에 무리가 없는 예보입니다",
         "unknownReason": null
       },
-      "baseAt": "20261223 0200",
+      "baseAt": "20261224 0200",
       "outlook": [
         {
-          "tmn": -11,
-          "tmx": -1,
-          "amRainPct": 10,
+          "tmn": -6,
+          "tmx": 2,
+          "amRainPct": 30,
           "amWeather": "맑음",
           "dayOffset": 5,
           "pmRainPct": 10,
-          "pmWeather": "구름많음"
+          "pmWeather": "맑음"
         },
         {
-          "tmn": -7,
+          "tmn": -6,
           "tmx": 2,
-          "amRainPct": 30,
-          "amWeather": "구름많음",
+          "amRainPct": 10,
+          "amWeather": "맑음",
           "dayOffset": 6,
           "pmRainPct": 10,
           "pmWeather": "맑음"
         },
         {
           "tmn": -6,
-          "tmx": 3,
+          "tmx": 2,
           "amRainPct": 10,
           "amWeather": "맑음",
           "dayOffset": 7,
@@ -128,8 +128,8 @@
           "pmWeather": "맑음"
         },
         {
-          "tmn": -5,
-          "tmx": 3,
+          "tmn": -8,
+          "tmx": 2,
           "amRainPct": 10,
           "amWeather": "맑음",
           "dayOffset": 8,
@@ -137,8 +137,8 @@
           "pmWeather": "맑음"
         },
         {
-          "tmn": -6,
-          "tmx": 1,
+          "tmn": -7,
+          "tmx": 3,
           "amRainPct": 10,
           "amWeather": "맑음",
           "dayOffset": 9,
@@ -147,7 +147,7 @@
         },
         {
           "tmn": -5,
-          "tmx": 3,
+          "tmx": 4,
           "amRainPct": 10,
           "amWeather": "맑음",
           "dayOffset": 10,
@@ -155,38 +155,38 @@
           "pmWeather": "맑음"
         }
       ],
-      "checkedAt": "2026-12-23",
+      "checkedAt": "2026-12-24",
       "signguCd5": "44150"
     },
     {
       "today": {
         "state": "good",
-        "detail": "흐림 · 최고 9℃ · 최저 0℃ · 강수확률 30%. 야외 이동에 무리가 없는 예보입니다",
+        "detail": "흐림 · 최고 9℃ · 최저 1℃ · 강수확률 30%. 야외 이동에 무리가 없는 예보입니다",
         "unknownReason": null
       },
-      "baseAt": "20261223 0200",
+      "baseAt": "20261224 0200",
       "outlook": [
         {
-          "tmn": -10,
-          "tmx": -1,
-          "amRainPct": 10,
+          "tmn": -5,
+          "tmx": 3,
+          "amRainPct": 30,
           "amWeather": "맑음",
           "dayOffset": 5,
           "pmRainPct": 10,
-          "pmWeather": "구름많음"
+          "pmWeather": "맑음"
         },
         {
-          "tmn": -6,
+          "tmn": -5,
           "tmx": 3,
-          "amRainPct": 30,
-          "amWeather": "구름많음",
+          "amRainPct": 10,
+          "amWeather": "맑음",
           "dayOffset": 6,
           "pmRainPct": 10,
           "pmWeather": "맑음"
         },
         {
           "tmn": -5,
-          "tmx": 4,
+          "tmx": 3,
           "amRainPct": 10,
           "amWeather": "맑음",
           "dayOffset": 7,
@@ -194,8 +194,8 @@
           "pmWeather": "맑음"
         },
         {
-          "tmn": -4,
-          "tmx": 4,
+          "tmn": -7,
+          "tmx": 3,
           "amRainPct": 10,
           "amWeather": "맑음",
           "dayOffset": 8,
@@ -204,7 +204,7 @@
         },
         {
           "tmn": -6,
-          "tmx": 3,
+          "tmx": 4,
           "amRainPct": 10,
           "amWeather": "맑음",
           "dayOffset": 9,
@@ -213,7 +213,7 @@
         },
         {
           "tmn": -4,
-          "tmx": 4,
+          "tmx": 5,
           "amRainPct": 10,
           "amWeather": "맑음",
           "dayOffset": 10,
@@ -221,7 +221,7 @@
           "pmWeather": "맑음"
         }
       ],
-      "checkedAt": "2026-12-23",
+      "checkedAt": "2026-12-24",
       "signguCd5": "44760"
     }
   ],
@@ -233,9 +233,9 @@
       "touDivCd": "2",
       "touDivNm": "외지인(b)",
       "signguCd5": "44150",
-      "windowEnd": "20261122",
-      "windowStart": "20261115",
-      "dailyAverage": 75061.875
+      "windowEnd": "20261123",
+      "windowStart": "20261116",
+      "dailyAverage": 67864.125
     },
     {
       "days": 8,
@@ -244,10 +244,10 @@
       "touDivCd": "2",
       "touDivNm": "외지인(b)",
       "signguCd5": "44760",
-      "windowEnd": "20261122",
-      "windowStart": "20261115",
-      "dailyAverage": 28880.6875
+      "windowEnd": "20261123",
+      "windowStart": "20261116",
+      "dailyAverage": 26689.25
     }
   ],
-  "fetchedAt": "2026-12-22T19:28:43.812Z"
+  "fetchedAt": "2026-12-23T19:28:42.010Z"
 }

@@ -264,11 +264,11 @@
     "capabilityCode": "path_continuity"
   },
   {
-    "detail": "혼잡 — 집중률 77.0 (40 이하 여유 · 70 이하 보통). 2026-12-25 기준, 향후 30일 예측치입니다",
+    "detail": "혼잡 — 집중률 82.8 (40 이하 여유 · 70 이하 보통). 2026-12-26 기준, 향후 30일 예측치입니다",
     "source": "tats",
     "status": "unsupported",
     "poiSlug": "gongsanseong",
-    "verifiedAt": "2026-12-25",
+    "verifiedAt": "2026-12-26",
     "absenceKind": null,
     "isKtoScored": false,
     "sourceField": null,
@@ -286,11 +286,11 @@
     "capabilityCode": "weather_warning"
   },
   {
-    "detail": "구름많음 · 최고 -4℃ · 최저 -10℃ · 강수확률 20%. 야외 이동에 무리가 없는 예보입니다",
+    "detail": "흐림 · 최고 -1℃ · 최저 -11℃ · 강수확률 30%. 야외 이동에 무리가 없는 예보입니다",
     "source": "kma",
     "status": "supported",
     "poiSlug": "gongsanseong",
-    "verifiedAt": "2026-12-26",
+    "verifiedAt": "2026-12-27",
     "absenceKind": null,
     "isKtoScored": false,
     "sourceField": null,
@@ -594,11 +594,11 @@
     "capabilityCode": "path_continuity"
   },
   {
-    "detail": "혼잡 — 집중률 88.8 (40 이하 여유 · 70 이하 보통). 2026-12-25 기준, 향후 30일 예측치입니다",
+    "detail": "혼잡 — 집중률 88.3 (40 이하 여유 · 70 이하 보통). 2026-12-26 기준, 향후 30일 예측치입니다",
     "source": "tats",
     "status": "unsupported",
     "poiSlug": "muryeong-royal-tombs",
-    "verifiedAt": "2026-12-25",
+    "verifiedAt": "2026-12-26",
     "absenceKind": null,
     "isKtoScored": false,
     "sourceField": null,
@@ -616,11 +616,11 @@
     "capabilityCode": "weather_warning"
   },
   {
-    "detail": "구름많음 · 최고 -4℃ · 최저 -10℃ · 강수확률 20%. 야외 이동에 무리가 없는 예보입니다",
+    "detail": "흐림 · 최고 -1℃ · 최저 -11℃ · 강수확률 30%. 야외 이동에 무리가 없는 예보입니다",
     "source": "kma",
     "status": "supported",
     "poiSlug": "muryeong-royal-tombs",
-    "verifiedAt": "2026-12-26",
+    "verifiedAt": "2026-12-27",
     "absenceKind": null,
     "isKtoScored": false,
     "sourceField": null,
@@ -924,11 +924,11 @@
     "capabilityCode": "path_continuity"
   },
   {
-    "detail": "혼잡 — 집중률 95.3 (40 이하 여유 · 70 이하 보통). 2026-12-25 기준, 향후 30일 예측치입니다",
+    "detail": "혼잡 — 집중률 99.6 (40 이하 여유 · 70 이하 보통). 2026-12-26 기준, 향후 30일 예측치입니다",
     "source": "tats",
     "status": "unsupported",
     "poiSlug": "gongju-national-museum",
-    "verifiedAt": "2026-12-25",
+    "verifiedAt": "2026-12-26",
     "absenceKind": null,
     "isKtoScored": false,
     "sourceField": null,
@@ -946,11 +946,11 @@
     "capabilityCode": "weather_warning"
   },
   {
-    "detail": "구름많음 · 최고 -4℃ · 최저 -10℃ · 강수확률 20%. 야외 이동에 무리가 없는 예보입니다",
+    "detail": "흐림 · 최고 -1℃ · 최저 -11℃ · 강수확률 30%. 야외 이동에 무리가 없는 예보입니다",
     "source": "kma",
     "status": "supported",
     "poiSlug": "gongju-national-museum",
-    "verifiedAt": "2026-12-26",
+    "verifiedAt": "2026-12-27",
     "absenceKind": null,
     "isKtoScored": false,
     "sourceField": null,
@@ -1254,11 +1254,11 @@
     "capabilityCode": "path_continuity"
   },
   {
-    "detail": "혼잡 — 집중률 70.1 (40 이하 여유 · 70 이하 보통). 2026-12-25 기준, 향후 30일 예측치입니다",
+    "detail": "혼잡 — 집중률 73.4 (40 이하 여유 · 70 이하 보통). 2026-12-26 기준, 향후 30일 예측치입니다",
     "source": "tats",
     "status": "unsupported",
     "poiSlug": "busosanseong",
-    "verifiedAt": "2026-12-25",
+    "verifiedAt": "2026-12-26",
     "absenceKind": null,
     "isKtoScored": false,
     "sourceField": null,
@@ -1276,11 +1276,11 @@
     "capabilityCode": "weather_warning"
   },
   {
-    "detail": "맑음 · 최고 -2℃ · 최저 -9℃ · 강수확률 0%. 야외 이동에 무리가 없는 예보입니다",
+    "detail": "눈 예보 — 흐림 · 최고 0℃ · 최저 -12℃ · 강수확률 60%. 비포장 경사로는 이동이 어려워집니다",
     "source": "kma",
-    "status": "supported",
+    "status": "unsupported",
     "poiSlug": "busosanseong",
-    "verifiedAt": "2026-12-26",
+    "verifiedAt": "2026-12-27",
     "absenceKind": null,
     "isKtoScored": false,
     "sourceField": null,
@@ -1584,11 +1584,11 @@
     "capabilityCode": "path_continuity"
   },
   {
-    "detail": "혼잡 — 집중률 85.6 (40 이하 여유 · 70 이하 보통). 2026-12-25 기준, 향후 30일 예측치입니다",
+    "detail": "혼잡 — 집중률 88.3 (40 이하 여유 · 70 이하 보통). 2026-12-26 기준, 향후 30일 예측치입니다",
     "source": "tats",
     "status": "unsupported",
     "poiSlug": "jeongnimsaji",
-    "verifiedAt": "2026-12-25",
+    "verifiedAt": "2026-12-26",
     "absenceKind": null,
     "isKtoScored": false,
     "sourceField": null,
@@ -1606,11 +1606,11 @@
     "capabilityCode": "weather_warning"
   },
   {
-    "detail": "맑음 · 최고 -2℃ · 최저 -9℃ · 강수확률 0%. 야외 이동에 무리가 없는 예보입니다",
+    "detail": "눈 예보 — 흐림 · 최고 0℃ · 최저 -12℃ · 강수확률 60%. 비포장 경사로는 이동이 어려워집니다",
     "source": "kma",
-    "status": "supported",
+    "status": "unsupported",
     "poiSlug": "jeongnimsaji",
-    "verifiedAt": "2026-12-26",
+    "verifiedAt": "2026-12-27",
     "absenceKind": null,
     "isKtoScored": false,
     "sourceField": null,
@@ -1914,11 +1914,11 @@
     "capabilityCode": "path_continuity"
   },
   {
-    "detail": "혼잡 — 집중률 71.8 (40 이하 여유 · 70 이하 보통). 2026-12-25 기준, 향후 30일 예측치입니다",
+    "detail": "혼잡 — 집중률 79.3 (40 이하 여유 · 70 이하 보통). 2026-12-26 기준, 향후 30일 예측치입니다",
     "source": "tats",
     "status": "unsupported",
     "poiSlug": "buyeo-national-museum",
-    "verifiedAt": "2026-12-25",
+    "verifiedAt": "2026-12-26",
     "absenceKind": null,
     "isKtoScored": false,
     "sourceField": null,
@@ -1936,11 +1936,11 @@
     "capabilityCode": "weather_warning"
   },
   {
-    "detail": "맑음 · 최고 -2℃ · 최저 -9℃ · 강수확률 0%. 야외 이동에 무리가 없는 예보입니다",
+    "detail": "눈 예보 — 흐림 · 최고 0℃ · 최저 -12℃ · 강수확률 60%. 비포장 경사로는 이동이 어려워집니다",
     "source": "kma",
-    "status": "supported",
+    "status": "unsupported",
     "poiSlug": "buyeo-national-museum",
-    "verifiedAt": "2026-12-26",
+    "verifiedAt": "2026-12-27",
     "absenceKind": null,
     "isKtoScored": false,
     "sourceField": null,
@@ -2244,11 +2244,11 @@
     "capabilityCode": "path_continuity"
   },
   {
-    "detail": "여유 — 집중률 30.2 (40 이하 여유 · 70 이하 보통). 2026-12-25 기준, 향후 30일 예측치입니다",
+    "detail": "여유 — 집중률 31.2 (40 이하 여유 · 70 이하 보통). 2026-12-26 기준, 향후 30일 예측치입니다",
     "source": "tats",
     "status": "supported",
     "poiSlug": "buyeo-royal-tombs",
-    "verifiedAt": "2026-12-25",
+    "verifiedAt": "2026-12-26",
     "absenceKind": null,
     "isKtoScored": false,
     "sourceField": null,
@@ -2266,11 +2266,11 @@
     "capabilityCode": "weather_warning"
   },
   {
-    "detail": "맑음 · 최고 -2℃ · 최저 -9℃ · 강수확률 0%. 야외 이동에 무리가 없는 예보입니다",
+    "detail": "눈 예보 — 흐림 · 최고 0℃ · 최저 -12℃ · 강수확률 60%. 비포장 경사로는 이동이 어려워집니다",
     "source": "kma",
-    "status": "supported",
+    "status": "unsupported",
     "poiSlug": "buyeo-royal-tombs",
-    "verifiedAt": "2026-12-26",
+    "verifiedAt": "2026-12-27",
     "absenceKind": null,
     "isKtoScored": false,
     "sourceField": null,
@@ -2574,11 +2574,11 @@
     "capabilityCode": "path_continuity"
   },
   {
-    "detail": "여유 — 집중률 32.6 (40 이하 여유 · 70 이하 보통). 2026-12-25 기준, 향후 30일 예측치입니다",
+    "detail": "여유 — 집중률 32.6 (40 이하 여유 · 70 이하 보통). 2026-12-26 기준, 향후 30일 예측치입니다",
     "source": "tats",
     "status": "supported",
     "poiSlug": "buyeo-naseong",
-    "verifiedAt": "2026-12-25",
+    "verifiedAt": "2026-12-26",
     "absenceKind": null,
     "isKtoScored": false,
     "sourceField": null,
@@ -2596,11 +2596,11 @@
     "capabilityCode": "weather_warning"
   },
   {
-    "detail": "맑음 · 최고 -2℃ · 최저 -9℃ · 강수확률 0%. 야외 이동에 무리가 없는 예보입니다",
+    "detail": "눈 예보 — 흐림 · 최고 0℃ · 최저 -12℃ · 강수확률 60%. 비포장 경사로는 이동이 어려워집니다",
     "source": "kma",
-    "status": "supported",
+    "status": "unsupported",
     "poiSlug": "buyeo-naseong",
-    "verifiedAt": "2026-12-26",
+    "verifiedAt": "2026-12-27",
     "absenceKind": null,
     "isKtoScored": false,
     "sourceField": null,
@@ -2904,11 +2904,11 @@
     "capabilityCode": "path_continuity"
   },
   {
-    "detail": "혼잡 — 집중률 100.0 (40 이하 여유 · 70 이하 보통). 2026-12-25 기준, 향후 30일 예측치입니다",
+    "detail": "혼잡 — 집중률 100.0 (40 이하 여유 · 70 이하 보통). 2026-12-26 기준, 향후 30일 예측치입니다",
     "source": "tats",
     "status": "unsupported",
     "poiSlug": "baekje-cultural-land",
-    "verifiedAt": "2026-12-25",
+    "verifiedAt": "2026-12-26",
     "absenceKind": null,
     "isKtoScored": false,
     "sourceField": null,
@@ -2926,11 +2926,11 @@
     "capabilityCode": "weather_warning"
   },
   {
-    "detail": "맑음 · 최고 -2℃ · 최저 -9℃ · 강수확률 0%. 야외 이동에 무리가 없는 예보입니다",
+    "detail": "눈 예보 — 흐림 · 최고 0℃ · 최저 -12℃ · 강수확률 60%. 비포장 경사로는 이동이 어려워집니다",
     "source": "kma",
-    "status": "supported",
+    "status": "unsupported",
     "poiSlug": "baekje-cultural-land",
-    "verifiedAt": "2026-12-26",
+    "verifiedAt": "2026-12-27",
     "absenceKind": null,
     "isKtoScored": false,
     "sourceField": null,
@@ -3256,11 +3256,11 @@
     "capabilityCode": "weather_warning"
   },
   {
-    "detail": "맑음 · 최고 -2℃ · 최저 -9℃ · 강수확률 0%. 야외 이동에 무리가 없는 예보입니다",
+    "detail": "눈 예보 — 흐림 · 최고 0℃ · 최저 -12℃ · 강수확률 60%. 비포장 경사로는 이동이 어려워집니다",
     "source": "kma",
-    "status": "supported",
+    "status": "unsupported",
     "poiSlug": "baekje-history-museum",
-    "verifiedAt": "2026-12-26",
+    "verifiedAt": "2026-12-27",
     "absenceKind": null,
     "isKtoScored": false,
     "sourceField": null,
@@ -3564,11 +3564,11 @@
     "capabilityCode": "path_continuity"
   },
   {
-    "detail": "여유 — 집중률 39.2 (40 이하 여유 · 70 이하 보통). 2026-12-25 기준, 향후 30일 예측치입니다",
+    "detail": "여유 — 집중률 39.2 (40 이하 여유 · 70 이하 보통). 2026-12-26 기준, 향후 30일 예측치입니다",
     "source": "tats",
     "status": "supported",
     "poiSlug": "gungnamji",
-    "verifiedAt": "2026-12-25",
+    "verifiedAt": "2026-12-26",
     "absenceKind": null,
     "isKtoScored": false,
     "sourceField": null,
@@ -3586,11 +3586,11 @@
     "capabilityCode": "weather_warning"
   },
   {
-    "detail": "맑음 · 최고 -2℃ · 최저 -9℃ · 강수확률 0%. 야외 이동에 무리가 없는 예보입니다",
+    "detail": "눈 예보 — 흐림 · 최고 0℃ · 최저 -12℃ · 강수확률 60%. 비포장 경사로는 이동이 어려워집니다",
     "source": "kma",
-    "status": "supported",
+    "status": "unsupported",
     "poiSlug": "gungnamji",
-    "verifiedAt": "2026-12-26",
+    "verifiedAt": "2026-12-27",
     "absenceKind": null,
     "isKtoScored": false,
     "sourceField": null,
@@ -3894,11 +3894,11 @@
     "capabilityCode": "path_continuity"
   },
   {
-    "detail": "여유 — 집중률 35.6 (40 이하 여유 · 70 이하 보통). 2026-12-25 기준, 향후 30일 예측치입니다",
+    "detail": "보통 — 집중률 46.8 (40 이하 여유 · 70 이하 보통). 2026-12-26 기준, 향후 30일 예측치입니다",
     "source": "tats",
-    "status": "supported",
+    "status": "partial",
     "poiSlug": "gudeurae-sculpture-park",
-    "verifiedAt": "2026-12-25",
+    "verifiedAt": "2026-12-26",
     "absenceKind": null,
     "isKtoScored": false,
     "sourceField": null,
@@ -3916,11 +3916,11 @@
     "capabilityCode": "weather_warning"
   },
   {
-    "detail": "맑음 · 최고 -2℃ · 최저 -9℃ · 강수확률 0%. 야외 이동에 무리가 없는 예보입니다",
+    "detail": "눈 예보 — 흐림 · 최고 0℃ · 최저 -12℃ · 강수확률 60%. 비포장 경사로는 이동이 어려워집니다",
     "source": "kma",
-    "status": "supported",
+    "status": "unsupported",
     "poiSlug": "gudeurae-sculpture-park",
-    "verifiedAt": "2026-12-26",
+    "verifiedAt": "2026-12-27",
     "absenceKind": null,
     "isKtoScored": false,
     "sourceField": null,
@@ -4224,11 +4224,11 @@
     "capabilityCode": "path_continuity"
   },
   {
-    "detail": "혼잡 — 집중률 72.7 (40 이하 여유 · 70 이하 보통). 2026-12-25 기준, 향후 30일 예측치입니다",
+    "detail": "혼잡 — 집중률 78.6 (40 이하 여유 · 70 이하 보통). 2026-12-26 기준, 향후 30일 예측치입니다",
     "source": "tats",
     "status": "unsupported",
     "poiSlug": "gomanaru",
-    "verifiedAt": "2026-12-25",
+    "verifiedAt": "2026-12-26",
     "absenceKind": null,
     "isKtoScored": false,
     "sourceField": null,
@@ -4246,11 +4246,11 @@
     "capabilityCode": "weather_warning"
   },
   {
-    "detail": "구름많음 · 최고 -4℃ · 최저 -10℃ · 강수확률 20%. 야외 이동에 무리가 없는 예보입니다",
+    "detail": "흐림 · 최고 -1℃ · 최저 -11℃ · 강수확률 30%. 야외 이동에 무리가 없는 예보입니다",
     "source": "kma",
     "status": "supported",
     "poiSlug": "gomanaru",
-    "verifiedAt": "2026-12-26",
+    "verifiedAt": "2026-12-27",
     "absenceKind": null,
     "isKtoScored": false,
     "sourceField": null,

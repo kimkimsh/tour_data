@@ -114,16 +114,6 @@
       },
       {
         "alt": "공산성",
-        "url": "https://tong.visitkorea.or.kr/cms2/website/88/1137688.jpg",
-        "kind": "gallery",
-        "caption": "공산성",
-        "attribution": "출처: 한국관광공사 관광사진갤러리 · 한국관광공사 김지호",
-        "licenseCode": null,
-        "noTransform": true,
-        "sourceField": "gallerySearchList1.galWebImageUrl"
-      },
-      {
-        "alt": "공산성",
         "url": "https://tong.visitkorea.or.kr/cms2/website/05/1747305.jpg",
         "kind": "gallery",
         "caption": "공산성",
@@ -188,6 +178,16 @@
         "kind": "gallery",
         "caption": "공산성",
         "attribution": "출처: 한국관광공사 관광사진갤러리 · 한국관광공사 김지호",
+        "licenseCode": null,
+        "noTransform": true,
+        "sourceField": "gallerySearchList1.galWebImageUrl"
+      },
+      {
+        "alt": "공산성",
+        "url": "https://tong.visitkorea.or.kr/cms2/website/86/2007486.jpg",
+        "kind": "gallery",
+        "caption": "공산성",
+        "attribution": "출처: 한국관광공사 관광사진갤러리 · 한국관광공사 김지호 ",
         "licenseCode": null,
         "noTransform": true,
         "sourceField": "gallerySearchList1.galWebImageUrl"
@@ -589,16 +589,6 @@
       },
       {
         "alt": "국립공주박물관",
-        "url": "https://tong.visitkorea.or.kr/cms2/website/14/1138314.jpg",
-        "kind": "gallery",
-        "caption": "국립공주박물관",
-        "attribution": "출처: 한국관광공사 관광사진갤러리 · 한국관광공사 김지호",
-        "licenseCode": null,
-        "noTransform": true,
-        "sourceField": "gallerySearchList1.galWebImageUrl"
-      },
-      {
-        "alt": "국립공주박물관",
         "url": "https://tong.visitkorea.or.kr/cms2/website/10/2724910.jpg",
         "kind": "gallery",
         "caption": "국립공주박물관",
@@ -632,36 +622,6 @@
         "url": "https://tong.visitkorea.or.kr/cms2/website/25/2724925.jpg",
         "kind": "gallery",
         "caption": "국립공주박물관",
-        "attribution": "출처: 한국관광공사 관광사진갤러리 · 한국관광공사 김지호",
-        "licenseCode": null,
-        "noTransform": true,
-        "sourceField": "gallerySearchList1.galWebImageUrl"
-      },
-      {
-        "alt": "무령왕릉 유물",
-        "url": "https://tong.visitkorea.or.kr/cms2/website/39/1137939.jpg",
-        "kind": "gallery",
-        "caption": "무령왕릉 유물",
-        "attribution": "출처: 한국관광공사 관광사진갤러리 · 한국관광공사 김지호",
-        "licenseCode": null,
-        "noTransform": true,
-        "sourceField": "gallerySearchList1.galWebImageUrl"
-      },
-      {
-        "alt": "무령왕릉 유물",
-        "url": "https://tong.visitkorea.or.kr/cms2/website/40/1137940.jpg",
-        "kind": "gallery",
-        "caption": "무령왕릉 유물",
-        "attribution": "출처: 한국관광공사 관광사진갤러리 · 한국관광공사 김지호",
-        "licenseCode": null,
-        "noTransform": true,
-        "sourceField": "gallerySearchList1.galWebImageUrl"
-      },
-      {
-        "alt": "무령왕릉 유물",
-        "url": "https://tong.visitkorea.or.kr/cms2/website/23/1138023.jpg",
-        "kind": "gallery",
-        "caption": "무령왕릉 유물",
         "attribution": "출처: 한국관광공사 관광사진갤러리 · 한국관광공사 김지호",
         "licenseCode": null,
         "noTransform": true,
@@ -774,46 +734,6 @@
       },
       {
         "alt": "부소산성",
-        "url": "https://tong.visitkorea.or.kr/cms2/website/87/1791887.jpg",
-        "kind": "gallery",
-        "caption": "부소산성",
-        "attribution": "출처: 한국관광공사 관광사진갤러리 · 한국관광공사 김지호",
-        "licenseCode": null,
-        "noTransform": true,
-        "sourceField": "gallerySearchList1.galWebImageUrl"
-      },
-      {
-        "alt": "부소산성",
-        "url": "https://tong.visitkorea.or.kr/cms2/website/88/1791888.jpg",
-        "kind": "gallery",
-        "caption": "부소산성",
-        "attribution": "출처: 한국관광공사 관광사진갤러리 · 한국관광공사 김지호",
-        "licenseCode": null,
-        "noTransform": true,
-        "sourceField": "gallerySearchList1.galWebImageUrl"
-      },
-      {
-        "alt": "부소산성",
-        "url": "https://tong.visitkorea.or.kr/cms2/website/98/1791898.jpg",
-        "kind": "gallery",
-        "caption": "부소산성",
-        "attribution": "출처: 한국관광공사 관광사진갤러리 · 한국관광공사 김지호",
-        "licenseCode": null,
-        "noTransform": true,
-        "sourceField": "gallerySearchList1.galWebImageUrl"
-      },
-      {
-        "alt": "부소산성",
-        "url": "https://tong.visitkorea.or.kr/cms2/website/11/1791911.jpg",
-        "kind": "gallery",
-        "caption": "부소산성",
-        "attribution": "출처: 한국관광공사 관광사진갤러리 · 한국관광공사 김지호",
-        "licenseCode": null,
-        "noTransform": true,
-        "sourceField": "gallerySearchList1.galWebImageUrl"
-      },
-      {
-        "alt": "부소산성",
         "url": "https://tong.visitkorea.or.kr/cms2/website/12/1791912.jpg",
         "kind": "gallery",
         "caption": "부소산성",
@@ -845,6 +765,46 @@
       {
         "alt": "부소산성",
         "url": "https://tong.visitkorea.or.kr/cms2/website/07/1831507.jpg",
+        "kind": "gallery",
+        "caption": "부소산성",
+        "attribution": "출처: 한국관광공사 관광사진갤러리 · 한국관광공사 김지호",
+        "licenseCode": null,
+        "noTransform": true,
+        "sourceField": "gallerySearchList1.galWebImageUrl"
+      },
+      {
+        "alt": "부소산성",
+        "url": "https://tong.visitkorea.or.kr/cms2/website/08/1831508.jpg",
+        "kind": "gallery",
+        "caption": "부소산성",
+        "attribution": "출처: 한국관광공사 관광사진갤러리 · 한국관광공사 김지호",
+        "licenseCode": null,
+        "noTransform": true,
+        "sourceField": "gallerySearchList1.galWebImageUrl"
+      },
+      {
+        "alt": "부소산성",
+        "url": "https://tong.visitkorea.or.kr/cms2/website/10/1831510.jpg",
+        "kind": "gallery",
+        "caption": "부소산성",
+        "attribution": "출처: 한국관광공사 관광사진갤러리 · 한국관광공사 김지호",
+        "licenseCode": null,
+        "noTransform": true,
+        "sourceField": "gallerySearchList1.galWebImageUrl"
+      },
+      {
+        "alt": "부소산성",
+        "url": "https://tong.visitkorea.or.kr/cms2/website/11/1831511.jpg",
+        "kind": "gallery",
+        "caption": "부소산성",
+        "attribution": "출처: 한국관광공사 관광사진갤러리 · 한국관광공사 김지호",
+        "licenseCode": null,
+        "noTransform": true,
+        "sourceField": "gallerySearchList1.galWebImageUrl"
+      },
+      {
+        "alt": "부소산성",
+        "url": "https://tong.visitkorea.or.kr/cms2/website/16/1831516.jpg",
         "kind": "gallery",
         "caption": "부소산성",
         "attribution": "출처: 한국관광공사 관광사진갤러리 · 한국관광공사 김지호",
@@ -1044,26 +1004,6 @@
       },
       {
         "alt": "정림사지",
-        "url": "https://tong.visitkorea.or.kr/cms2/website/93/1831093.jpg",
-        "kind": "gallery",
-        "caption": "정림사지",
-        "attribution": "출처: 한국관광공사 관광사진갤러리 · 한국관광공사 김지호",
-        "licenseCode": null,
-        "noTransform": true,
-        "sourceField": "gallerySearchList1.galWebImageUrl"
-      },
-      {
-        "alt": "정림사지",
-        "url": "https://tong.visitkorea.or.kr/cms2/website/04/1831104.jpg",
-        "kind": "gallery",
-        "caption": "정림사지",
-        "attribution": "출처: 한국관광공사 관광사진갤러리 · 한국관광공사 김지호",
-        "licenseCode": null,
-        "noTransform": true,
-        "sourceField": "gallerySearchList1.galWebImageUrl"
-      },
-      {
-        "alt": "정림사지",
         "url": "https://tong.visitkorea.or.kr/cms2/website/05/1831105.jpg",
         "kind": "gallery",
         "caption": "정림사지",
@@ -1108,6 +1048,26 @@
         "kind": "gallery",
         "caption": "정림사지",
         "attribution": "출처: 한국관광공사 관광사진갤러리 · 한국관광공사 김지호",
+        "licenseCode": null,
+        "noTransform": true,
+        "sourceField": "gallerySearchList1.galWebImageUrl"
+      },
+      {
+        "alt": "정림사지",
+        "url": "https://tong.visitkorea.or.kr/cms2/website/10/1831110.jpg",
+        "kind": "gallery",
+        "caption": "정림사지",
+        "attribution": "출처: 한국관광공사 관광사진갤러리 · 한국관광공사 김지호",
+        "licenseCode": null,
+        "noTransform": true,
+        "sourceField": "gallerySearchList1.galWebImageUrl"
+      },
+      {
+        "alt": "정림사지박물관",
+        "url": "https://tong.visitkorea.or.kr/cms2/website/25/2006525.jpg",
+        "kind": "gallery",
+        "caption": "정림사지박물관",
+        "attribution": "출처: 한국관광공사 관광사진갤러리 · 한국관광공사 이범수",
         "licenseCode": null,
         "noTransform": true,
         "sourceField": "gallerySearchList1.galWebImageUrl"
@@ -1302,80 +1262,80 @@
       },
       {
         "alt": "국립부여박물관",
-        "url": "https://tong.visitkorea.or.kr/cms2/website/13/1831113.jpg",
+        "url": "https://tong.visitkorea.or.kr/cms2/website/02/2006402.jpg",
         "kind": "gallery",
         "caption": "국립부여박물관",
-        "attribution": "출처: 한국관광공사 관광사진갤러리 · 한국관광공사 김지호",
+        "attribution": "출처: 한국관광공사 관광사진갤러리 · 한국관광공사 이범수",
         "licenseCode": null,
         "noTransform": true,
         "sourceField": "gallerySearchList1.galWebImageUrl"
       },
       {
         "alt": "국립부여박물관",
-        "url": "https://tong.visitkorea.or.kr/cms2/website/15/1831115.jpg",
+        "url": "https://tong.visitkorea.or.kr/cms2/website/03/2006403.jpg",
         "kind": "gallery",
         "caption": "국립부여박물관",
-        "attribution": "출처: 한국관광공사 관광사진갤러리 · 한국관광공사 김지호",
+        "attribution": "출처: 한국관광공사 관광사진갤러리 · 한국관광공사 이범수",
         "licenseCode": null,
         "noTransform": true,
         "sourceField": "gallerySearchList1.galWebImageUrl"
       },
       {
         "alt": "국립부여박물관",
-        "url": "https://tong.visitkorea.or.kr/cms2/website/16/1831116.jpg",
+        "url": "https://tong.visitkorea.or.kr/cms2/website/04/2006404.jpg",
         "kind": "gallery",
         "caption": "국립부여박물관",
-        "attribution": "출처: 한국관광공사 관광사진갤러리 · 한국관광공사 김지호",
+        "attribution": "출처: 한국관광공사 관광사진갤러리 · 한국관광공사 이범수",
         "licenseCode": null,
         "noTransform": true,
         "sourceField": "gallerySearchList1.galWebImageUrl"
       },
       {
         "alt": "국립부여박물관",
-        "url": "https://tong.visitkorea.or.kr/cms2/website/17/1831117.jpg",
+        "url": "https://tong.visitkorea.or.kr/cms2/website/07/2006407.jpg",
         "kind": "gallery",
         "caption": "국립부여박물관",
-        "attribution": "출처: 한국관광공사 관광사진갤러리 · 한국관광공사 김지호",
+        "attribution": "출처: 한국관광공사 관광사진갤러리 · 한국관광공사 이범수",
         "licenseCode": null,
         "noTransform": true,
         "sourceField": "gallerySearchList1.galWebImageUrl"
       },
       {
         "alt": "국립부여박물관",
-        "url": "https://tong.visitkorea.or.kr/cms2/website/26/1831126.jpg",
+        "url": "https://tong.visitkorea.or.kr/cms2/website/10/2006410.jpg",
         "kind": "gallery",
         "caption": "국립부여박물관",
-        "attribution": "출처: 한국관광공사 관광사진갤러리 · 한국관광공사 김지호",
+        "attribution": "출처: 한국관광공사 관광사진갤러리 · 한국관광공사 이범수",
         "licenseCode": null,
         "noTransform": true,
         "sourceField": "gallerySearchList1.galWebImageUrl"
       },
       {
         "alt": "국립부여박물관",
-        "url": "https://tong.visitkorea.or.kr/cms2/website/33/1831133.jpg",
+        "url": "https://tong.visitkorea.or.kr/cms2/website/11/2006411.jpg",
         "kind": "gallery",
         "caption": "국립부여박물관",
-        "attribution": "출처: 한국관광공사 관광사진갤러리 · 한국관광공사 김지호",
+        "attribution": "출처: 한국관광공사 관광사진갤러리 · 한국관광공사 이범수",
         "licenseCode": null,
         "noTransform": true,
         "sourceField": "gallerySearchList1.galWebImageUrl"
       },
       {
         "alt": "국립부여박물관",
-        "url": "https://tong.visitkorea.or.kr/cms2/website/36/1831136.jpg",
+        "url": "https://tong.visitkorea.or.kr/cms2/website/14/2006414.jpg",
         "kind": "gallery",
         "caption": "국립부여박물관",
-        "attribution": "출처: 한국관광공사 관광사진갤러리 · 한국관광공사 김지호",
+        "attribution": "출처: 한국관광공사 관광사진갤러리 · 한국관광공사 이범수",
         "licenseCode": null,
         "noTransform": true,
         "sourceField": "gallerySearchList1.galWebImageUrl"
       },
       {
         "alt": "국립부여박물관",
-        "url": "https://tong.visitkorea.or.kr/cms2/website/39/1831139.jpg",
+        "url": "https://tong.visitkorea.or.kr/cms2/website/18/2006418.jpg",
         "kind": "gallery",
         "caption": "국립부여박물관",
-        "attribution": "출처: 한국관광공사 관광사진갤러리 · 한국관광공사 김지호",
+        "attribution": "출처: 한국관광공사 관광사진갤러리 · 한국관광공사 이범수",
         "licenseCode": null,
         "noTransform": true,
         "sourceField": "gallerySearchList1.galWebImageUrl"
@@ -1976,7 +1936,7 @@
       },
       {
         "alt": "백제문화단지",
-        "url": "https://tong.visitkorea.or.kr/cms2/website/09/1136909.jpg",
+        "url": "https://tong.visitkorea.or.kr/cms2/website/54/1136954.jpg",
         "kind": "gallery",
         "caption": "백제문화단지",
         "attribution": "출처: 한국관광공사 관광사진갤러리 · 한국관광공사 김지호",
@@ -1986,7 +1946,7 @@
       },
       {
         "alt": "백제문화단지",
-        "url": "https://tong.visitkorea.or.kr/cms2/website/13/1136913.jpg",
+        "url": "https://tong.visitkorea.or.kr/cms2/website/60/1136960.jpg",
         "kind": "gallery",
         "caption": "백제문화단지",
         "attribution": "출처: 한국관광공사 관광사진갤러리 · 한국관광공사 김지호",
@@ -1996,7 +1956,7 @@
       },
       {
         "alt": "백제문화단지",
-        "url": "https://tong.visitkorea.or.kr/cms2/website/21/1136921.jpg",
+        "url": "https://tong.visitkorea.or.kr/cms2/website/62/1136962.jpg",
         "kind": "gallery",
         "caption": "백제문화단지",
         "attribution": "출처: 한국관광공사 관광사진갤러리 · 한국관광공사 김지호",
@@ -2006,7 +1966,7 @@
       },
       {
         "alt": "백제문화단지",
-        "url": "https://tong.visitkorea.or.kr/cms2/website/24/1136924.jpg",
+        "url": "https://tong.visitkorea.or.kr/cms2/website/69/1136969.jpg",
         "kind": "gallery",
         "caption": "백제문화단지",
         "attribution": "출처: 한국관광공사 관광사진갤러리 · 한국관광공사 김지호",
@@ -2016,7 +1976,7 @@
       },
       {
         "alt": "백제문화단지",
-        "url": "https://tong.visitkorea.or.kr/cms2/website/31/1136931.jpg",
+        "url": "https://tong.visitkorea.or.kr/cms2/website/77/1136977.jpg",
         "kind": "gallery",
         "caption": "백제문화단지",
         "attribution": "출처: 한국관광공사 관광사진갤러리 · 한국관광공사 김지호",
@@ -2026,7 +1986,7 @@
       },
       {
         "alt": "백제문화단지",
-        "url": "https://tong.visitkorea.or.kr/cms2/website/33/1136933.jpg",
+        "url": "https://tong.visitkorea.or.kr/cms2/website/97/1136997.jpg",
         "kind": "gallery",
         "caption": "백제문화단지",
         "attribution": "출처: 한국관광공사 관광사진갤러리 · 한국관광공사 김지호",
@@ -2191,16 +2151,6 @@
         "licenseCode": "Type1",
         "noTransform": false,
         "sourceField": "detailImage2.originimgurl"
-      },
-      {
-        "alt": "백제역사문화관",
-        "url": "https://tong.visitkorea.or.kr/cms2/website/43/1137343.jpg",
-        "kind": "gallery",
-        "caption": "백제역사문화관",
-        "attribution": "출처: 한국관광공사 관광사진갤러리 · 한국관광공사 김지호",
-        "licenseCode": null,
-        "noTransform": true,
-        "sourceField": "gallerySearchList1.galWebImageUrl"
       },
       {
         "alt": "백제역사문화관",

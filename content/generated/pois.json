@@ -334,7 +334,7 @@
       },
       {
         "alt": "공주 무령왕릉과 왕릉원",
-        "url": "https://tong.visitkorea.or.kr/cms2/website/74/2007774.jpg",
+        "url": "https://tong.visitkorea.or.kr/cms2/website/92/2007792.jpg",
         "kind": "gallery",
         "caption": "공주 무령왕릉과 왕릉원",
         "attribution": "출처: 한국관광공사 관광사진갤러리 · 한국관광공사 김지호",
@@ -344,7 +344,7 @@
       },
       {
         "alt": "공주 무령왕릉과 왕릉원",
-        "url": "https://tong.visitkorea.or.kr/cms2/website/75/2007775.jpg",
+        "url": "https://tong.visitkorea.or.kr/cms2/website/94/2007794.jpg",
         "kind": "gallery",
         "caption": "공주 무령왕릉과 왕릉원",
         "attribution": "출처: 한국관광공사 관광사진갤러리 · 한국관광공사 김지호",
@@ -354,7 +354,7 @@
       },
       {
         "alt": "공주 무령왕릉과 왕릉원",
-        "url": "https://tong.visitkorea.or.kr/cms2/website/76/2007776.jpg",
+        "url": "https://tong.visitkorea.or.kr/cms2/website/95/2007795.jpg",
         "kind": "gallery",
         "caption": "공주 무령왕릉과 왕릉원",
         "attribution": "출처: 한국관광공사 관광사진갤러리 · 한국관광공사 김지호",
@@ -364,7 +364,7 @@
       },
       {
         "alt": "공주 무령왕릉과 왕릉원",
-        "url": "https://tong.visitkorea.or.kr/cms2/website/77/2007777.jpg",
+        "url": "https://tong.visitkorea.or.kr/cms2/website/96/2007796.jpg",
         "kind": "gallery",
         "caption": "공주 무령왕릉과 왕릉원",
         "attribution": "출처: 한국관광공사 관광사진갤러리 · 한국관광공사 김지호",
@@ -374,7 +374,7 @@
       },
       {
         "alt": "공주 무령왕릉과 왕릉원",
-        "url": "https://tong.visitkorea.or.kr/cms2/website/78/2007778.jpg",
+        "url": "https://tong.visitkorea.or.kr/cms2/website/99/2007799.jpg",
         "kind": "gallery",
         "caption": "공주 무령왕릉과 왕릉원",
         "attribution": "출처: 한국관광공사 관광사진갤러리 · 한국관광공사 김지호",
@@ -384,7 +384,7 @@
       },
       {
         "alt": "공주 무령왕릉과 왕릉원",
-        "url": "https://tong.visitkorea.or.kr/cms2/website/79/2007779.jpg",
+        "url": "/api/image-proxy?url=https%3A%2F%2Ftong.visitkorea.or.kr%2Fcms2%2Fwebsite%2F01%2F2007801.jpg",
         "kind": "gallery",
         "caption": "공주 무령왕릉과 왕릉원",
         "attribution": "출처: 한국관광공사 관광사진갤러리 · 한국관광공사 김지호",
@@ -394,7 +394,7 @@
       },
       {
         "alt": "공주 무령왕릉과 왕릉원",
-        "url": "https://tong.visitkorea.or.kr/cms2/website/80/2007780.jpg",
+        "url": "https://tong.visitkorea.or.kr/cms2/website/02/2007802.jpg",
         "kind": "gallery",
         "caption": "공주 무령왕릉과 왕릉원",
         "attribution": "출처: 한국관광공사 관광사진갤러리 · 한국관광공사 김지호",
@@ -404,7 +404,7 @@
       },
       {
         "alt": "공주 무령왕릉과 왕릉원",
-        "url": "https://tong.visitkorea.or.kr/cms2/website/81/2007781.jpg",
+        "url": "/api/image-proxy?url=https%3A%2F%2Ftong.visitkorea.or.kr%2Fcms2%2Fwebsite%2F04%2F2007804.jpg",
         "kind": "gallery",
         "caption": "공주 무령왕릉과 왕릉원",
         "attribution": "출처: 한국관광공사 관광사진갤러리 · 한국관광공사 김지호",
@@ -1063,10 +1063,10 @@
         "sourceField": "gallerySearchList1.galWebImageUrl"
       },
       {
-        "alt": "정림사지박물관",
-        "url": "https://tong.visitkorea.or.kr/cms2/website/25/2006525.jpg",
+        "alt": "정림사지",
+        "url": "https://tong.visitkorea.or.kr/cms2/website/18/2027918.jpg",
         "kind": "gallery",
-        "caption": "정림사지박물관",
+        "caption": "정림사지",
         "attribution": "출처: 한국관광공사 관광사진갤러리 · 한국관광공사 이범수",
         "licenseCode": null,
         "noTransform": true,
@@ -1259,86 +1259,6 @@
         "licenseCode": "Type1",
         "noTransform": false,
         "sourceField": "detailImage2.originimgurl"
-      },
-      {
-        "alt": "국립부여박물관",
-        "url": "https://tong.visitkorea.or.kr/cms2/website/02/2006402.jpg",
-        "kind": "gallery",
-        "caption": "국립부여박물관",
-        "attribution": "출처: 한국관광공사 관광사진갤러리 · 한국관광공사 이범수",
-        "licenseCode": null,
-        "noTransform": true,
-        "sourceField": "gallerySearchList1.galWebImageUrl"
-      },
-      {
-        "alt": "국립부여박물관",
-        "url": "https://tong.visitkorea.or.kr/cms2/website/03/2006403.jpg",
-        "kind": "gallery",
-        "caption": "국립부여박물관",
-        "attribution": "출처: 한국관광공사 관광사진갤러리 · 한국관광공사 이범수",
-        "licenseCode": null,
-        "noTransform": true,
-        "sourceField": "gallerySearchList1.galWebImageUrl"
-      },
-      {
-        "alt": "국립부여박물관",
-        "url": "https://tong.visitkorea.or.kr/cms2/website/04/2006404.jpg",
-        "kind": "gallery",
-        "caption": "국립부여박물관",
-        "attribution": "출처: 한국관광공사 관광사진갤러리 · 한국관광공사 이범수",
-        "licenseCode": null,
-        "noTransform": true,
-        "sourceField": "gallerySearchList1.galWebImageUrl"
-      },
-      {
-        "alt": "국립부여박물관",
-        "url": "https://tong.visitkorea.or.kr/cms2/website/07/2006407.jpg",
-        "kind": "gallery",
-        "caption": "국립부여박물관",
-        "attribution": "출처: 한국관광공사 관광사진갤러리 · 한국관광공사 이범수",
-        "licenseCode": null,
-        "noTransform": true,
-        "sourceField": "gallerySearchList1.galWebImageUrl"
-      },
-      {
-        "alt": "국립부여박물관",
-        "url": "https://tong.visitkorea.or.kr/cms2/website/10/2006410.jpg",
-        "kind": "gallery",
-        "caption": "국립부여박물관",
-        "attribution": "출처: 한국관광공사 관광사진갤러리 · 한국관광공사 이범수",
-        "licenseCode": null,
-        "noTransform": true,
-        "sourceField": "gallerySearchList1.galWebImageUrl"
-      },
-      {
-        "alt": "국립부여박물관",
-        "url": "https://tong.visitkorea.or.kr/cms2/website/11/2006411.jpg",
-        "kind": "gallery",
-        "caption": "국립부여박물관",
-        "attribution": "출처: 한국관광공사 관광사진갤러리 · 한국관광공사 이범수",
-        "licenseCode": null,
-        "noTransform": true,
-        "sourceField": "gallerySearchList1.galWebImageUrl"
-      },
-      {
-        "alt": "국립부여박물관",
-        "url": "https://tong.visitkorea.or.kr/cms2/website/14/2006414.jpg",
-        "kind": "gallery",
-        "caption": "국립부여박물관",
-        "attribution": "출처: 한국관광공사 관광사진갤러리 · 한국관광공사 이범수",
-        "licenseCode": null,
-        "noTransform": true,
-        "sourceField": "gallerySearchList1.galWebImageUrl"
-      },
-      {
-        "alt": "국립부여박물관",
-        "url": "https://tong.visitkorea.or.kr/cms2/website/18/2006418.jpg",
-        "kind": "gallery",
-        "caption": "국립부여박물관",
-        "attribution": "출처: 한국관광공사 관광사진갤러리 · 한국관광공사 이범수",
-        "licenseCode": null,
-        "noTransform": true,
-        "sourceField": "gallerySearchList1.galWebImageUrl"
       }
     ],
     "cityEn": "Buyeo",
@@ -2151,26 +2071,6 @@
         "licenseCode": "Type1",
         "noTransform": false,
         "sourceField": "detailImage2.originimgurl"
-      },
-      {
-        "alt": "백제역사문화관",
-        "url": "https://tong.visitkorea.or.kr/cms2/website/10/2006810.jpg",
-        "kind": "gallery",
-        "caption": "백제역사문화관",
-        "attribution": "출처: 한국관광공사 관광사진갤러리 · 한국관광공사 이범수",
-        "licenseCode": null,
-        "noTransform": true,
-        "sourceField": "gallerySearchList1.galWebImageUrl"
-      },
-      {
-        "alt": "백제역사문화관",
-        "url": "https://tong.visitkorea.or.kr/cms2/website/12/2006812.jpg",
-        "kind": "gallery",
-        "caption": "백제역사문화관",
-        "attribution": "출처: 한국관광공사 관광사진갤러리 · 한국관광공사 이범수",
-        "licenseCode": null,
-        "noTransform": true,
-        "sourceField": "gallerySearchList1.galWebImageUrl"
       },
       {
         "alt": "백제역사문화관",
